@@ -1,0 +1,37 @@
+body{
+
+    color:red;
+    font-family: sans-serif;
+  background-image: url("https://images.pexels.com/photos/9958971/pexels-photo-9958971.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: right;
+    background-attachment: fixed;
+}
+img{
+  size-adjust: 200px;
+}
+ul{
+  color: aqua;
+  align-content: center;
+  float: left;
+}
+div{
+  image-rendering: 70px;
+}
+main{
+  shape-image-threshold: inherit;
+}
+header{
+  color:yellow;
+}
+#car{
+  height: 400px;
+}
+#section{
+  height: 300px;
+}
+#sow{
+  height: 400px;
+  color: chartreuse;
+}
